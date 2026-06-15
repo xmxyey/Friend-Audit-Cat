@@ -1,0 +1,10 @@
+config.py
+
+friend_snapshot.json
+friend_snapshot_old.json
+backup.json
+
+__pycache__/
+*.pyc
+
+.DS_Store
